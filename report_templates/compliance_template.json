@@ -1,0 +1,15 @@
+{
+    "title": "Regulatory Compliance Report",
+    "sections": [
+        "Compliance Summary",
+        "Transaction Monitoring Results",
+        "False Positive Analysis",
+        "Remediation Actions",
+        "Compliance Metrics"
+    ],
+    "required_fields": [
+        "Reporting Period",
+        "Compliance Officer",
+        "Regulatory Framework"
+    ]
+}

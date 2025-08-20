@@ -1,0 +1,16 @@
+{
+    "title": "Suspicious Activity Report",
+    "sections": [
+        "Executive Summary",
+        "Suspicious Transactions Overview",
+        "High-Risk Customer Analysis",
+        "Transaction Patterns",
+        "Recommendations"
+    ],
+    "required_fields": [
+        "Detection Date",
+        "Reporting Institution",
+        "Suspected Activity Type",
+        "Transaction IDs"
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "risk_thresholds": {
+        "high_risk_amount": 10000,
+        "medium_risk_amount": 5000,
+        "suspicious_pattern_threshold": 0.8,
+        "geographic_risk_score": 0.7
+    },
+    "alert_settings": {
+        "email_enabled": true,
+        "sms_enabled": false,
+        "webhook_enabled": true,
+        "high_risk_threshold": 8.0,
+        "medium_risk_threshold": 5.0,
+        "alert_cooldown_minutes": 15
+    },
+    "system_settings": {
+        "institution_name": "Sample Financial Institution",
+        "compliance_officer": "John Doe",
+        "timezone": "UTC",
+        "auto_backup": true,
+        "backup_frequency": "Daily",
+        "data_retention_days": 2555
+    },
+    "ml_settings": {
+        "model_path": "models/aml_model.pkl",
+        "retrain_frequency": "Monthly",
+        "feature_importance": true,
+        "batch_size": 1000,
+        "max_workers": 4
+    },
+    "last_updated": "2024-01-01T00:00:00"
+}
